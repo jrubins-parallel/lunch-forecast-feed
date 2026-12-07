@@ -1,51 +1,60 @@
 {
- "generated": "2026-11-27T09:59-08:00",
+ "generated": "2026-12-07T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
- "top1_pct": 19,
- "top3_pct": 42,
+ "top1_pct": 16,
+ "top3_pct": 41,
  "recent": [
   {
-   "date": "2026-11-25",
-   "vendor": "Unknown",
-   "icon": "🍽️",
-   "cuisine": "Not named in the post",
-   "announced": "11:12",
+   "date": "2026-12-04",
+   "vendor": "Urbane Cafe",
+   "icon": "🥪",
+   "cuisine": "Sandwiches",
+   "announced": "10:50",
    "late": false
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-12-03",
+   "vendor": "Sticky Rice",
+   "icon": "🍚",
+   "cuisine": "Thai",
+   "announced": "11:09",
+   "late": false
+  },
+  {
+   "date": "2026-12-02",
+   "vendor": "Gogobop",
+   "icon": "🍚",
+   "cuisine": "Korean bibimbap",
+   "announced": "11:04",
+   "late": false
+  },
+  {
+   "date": "2026-12-01",
    "vendor": "Porto's",
    "icon": "🥐",
    "cuisine": "Cuban bakery",
-   "announced": "10:54",
+   "announced": "10:36",
    "late": false
   },
   {
-   "date": "2026-11-23",
-   "vendor": "Sweetgreen",
-   "icon": "🥗",
-   "cuisine": "Salad bowls",
-   "announced": "11:01",
-   "late": false
-  },
-  {
-   "date": "2026-11-20",
-   "vendor": "Chipotle",
-   "icon": "🌯",
-   "cuisine": "Burritos",
-   "announced": "11:21",
-   "late": false
-  },
-  {
-   "date": "2026-11-19",
+   "date": "2026-11-30",
    "vendor": "Mendocino Farms",
    "icon": "🥪",
    "cuisine": "Sandwiches & salads",
-   "announced": "10:41",
+   "announced": "10:44",
    "late": false
   }
  ],
  "advisories": [
+  {
+   "id": "confirmed-2026-12-07",
+   "date": "2026-12-07",
+   "label": "Mon Dec 7",
+   "icon": "📣",
+   "kind": "Announced",
+   "title": "John's Kabob",
+   "detail": "John's Kabob running late, ETA ~11:30 today"
+  },
   {
    "id": "closed-2026-12-21",
    "date": "2026-12-21",
@@ -81,78 +90,27 @@
    "kind": "No catering",
    "title": "Year-end break (expected, like last year)",
    "detail": "Office holiday: no catered lunch."
-  },
-  {
-   "id": "closed-2026-12-25",
-   "date": "2026-12-25",
-   "label": "Fri Dec 25",
-   "icon": "🏖️",
-   "kind": "No catering",
-   "title": "Year-end break (expected, like last year)",
-   "detail": "Office holiday: no catered lunch."
   }
  ],
  "forecast": [
   {
-   "date": "2026-11-27",
-   "dow": "Fri",
-   "label": "Nov 27",
-   "weekend": true,
-   "sky": "🏖️",
-   "condition": "Day after Thanksgiving",
-   "vendor": "",
-   "short": "",
-   "icon": "",
-   "p": null,
-   "arrival": "",
-   "delay_pct": null
-  },
-  {
-   "date": "2026-11-28",
-   "dow": "Sat",
-   "label": "Nov 28",
-   "weekend": true,
-   "sky": "🌙",
-   "condition": "No catering",
-   "vendor": "",
-   "short": "",
-   "icon": "",
-   "p": null,
-   "arrival": "",
-   "delay_pct": null
-  },
-  {
-   "date": "2026-11-29",
-   "dow": "Sun",
-   "label": "Nov 29",
-   "weekend": true,
-   "sky": "🌙",
-   "condition": "No catering",
-   "vendor": "",
-   "short": "",
-   "icon": "",
-   "p": null,
-   "arrival": "",
-   "delay_pct": null
-  },
-  {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "dow": "Mon",
-   "label": "Nov 30",
+   "label": "Dec 7",
    "weekend": false,
    "sky": "⛅",
    "condition": "Partly cloudy",
    "vendor": "Tender Greens",
    "short": "Tender Greens",
    "icon": "🥗",
-   "p": 26,
-   "arrival": "10:58",
-   "delay_pct": 10
+   "p": 24,
+   "arrival": "10:57",
+   "delay_pct": 9
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-08",
    "dow": "Tue",
-   "label": "Dec 1",
+   "label": "Dec 8",
    "weekend": false,
    "sky": "☁️",
    "condition": "Cloudy",
@@ -160,41 +118,41 @@
    "short": "Mendo",
    "icon": "🥪",
    "p": 9,
-   "arrival": "11:03",
+   "arrival": "11:02",
    "delay_pct": 8
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-09",
    "dow": "Wed",
-   "label": "Dec 2",
+   "label": "Dec 9",
+   "weekend": false,
+   "sky": "⛅",
+   "condition": "Partly cloudy",
+   "vendor": "Porto's",
+   "short": "Porto's",
+   "icon": "🥐",
+   "p": 22,
+   "arrival": "11:04",
+   "delay_pct": 0
+  },
+  {
+   "date": "2026-12-10",
+   "dow": "Thu",
+   "label": "Dec 10",
    "weekend": false,
    "sky": "☁️",
    "condition": "Cloudy",
    "vendor": "Guzzu",
    "short": "Guzzu",
    "icon": "🍱",
-   "p": 7,
-   "arrival": "11:03",
-   "delay_pct": 0
-  },
-  {
-   "date": "2026-12-03",
-   "dow": "Thu",
-   "label": "Dec 3",
-   "weekend": false,
-   "sky": "☁️",
-   "condition": "Cloudy",
-   "vendor": "Porto's",
-   "short": "Porto's",
-   "icon": "🥐",
-   "p": 13,
+   "p": 11,
    "arrival": "10:58",
    "delay_pct": 0
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "dow": "Fri",
-   "label": "Dec 4",
+   "label": "Dec 11",
    "weekend": false,
    "sky": "☁️",
    "condition": "Cloudy",
@@ -202,13 +160,13 @@
    "short": "Ggiata",
    "icon": "🥪",
    "p": 9,
-   "arrival": "11:00",
-   "delay_pct": 25
+   "arrival": "10:56",
+   "delay_pct": 27
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "dow": "Sat",
-   "label": "Dec 5",
+   "label": "Dec 12",
    "weekend": true,
    "sky": "🌙",
    "condition": "No catering",
@@ -218,6 +176,48 @@
    "p": null,
    "arrival": "",
    "delay_pct": null
+  },
+  {
+   "date": "2026-12-13",
+   "dow": "Sun",
+   "label": "Dec 13",
+   "weekend": true,
+   "sky": "🌙",
+   "condition": "No catering",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-14",
+   "dow": "Mon",
+   "label": "Dec 14",
+   "weekend": false,
+   "sky": "⛅",
+   "condition": "Partly cloudy",
+   "vendor": "Tender Greens",
+   "short": "Tender Greens",
+   "icon": "🥗",
+   "p": 24,
+   "arrival": "10:57",
+   "delay_pct": 9
+  },
+  {
+   "date": "2026-12-15",
+   "dow": "Tue",
+   "label": "Dec 15",
+   "weekend": false,
+   "sky": "☁️",
+   "condition": "Cloudy",
+   "vendor": "Mendocino Farms",
+   "short": "Mendo",
+   "icon": "🥪",
+   "p": 8,
+   "arrival": "11:02",
+   "delay_pct": 8
   }
  ]
 }
