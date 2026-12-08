@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-07T11:11-08:00",
+ "generated": "2026-12-08T09:58-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 16,
- "top3_pct": 41,
+ "top3_pct": 40,
  "recent": [
+  {
+   "date": "2026-12-07",
+   "vendor": "John's Kabob",
+   "icon": "🍢",
+   "cuisine": "Mediterranean kabobs",
+   "announced": "11:24",
+   "late": true
+  },
   {
    "date": "2026-12-04",
    "vendor": "Urbane Cafe",
@@ -35,26 +43,9 @@
    "cuisine": "Cuban bakery",
    "announced": "10:36",
    "late": false
-  },
-  {
-   "date": "2026-11-30",
-   "vendor": "Mendocino Farms",
-   "icon": "🥪",
-   "cuisine": "Sandwiches & salads",
-   "announced": "10:44",
-   "late": false
   }
  ],
  "advisories": [
-  {
-   "id": "confirmed-2026-12-07",
-   "date": "2026-12-07",
-   "label": "Mon Dec 7",
-   "icon": "📣",
-   "kind": "Announced",
-   "title": "John's Kabob",
-   "detail": "John's Kabob running late, ETA ~11:30 today"
-  },
   {
    "id": "closed-2026-12-21",
    "date": "2026-12-21",
@@ -90,23 +81,18 @@
    "kind": "No catering",
    "title": "Year-end break (expected, like last year)",
    "detail": "Office holiday: no catered lunch."
+  },
+  {
+   "id": "closed-2026-12-25",
+   "date": "2026-12-25",
+   "label": "Fri Dec 25",
+   "icon": "🏖️",
+   "kind": "No catering",
+   "title": "Year-end break (expected, like last year)",
+   "detail": "Office holiday: no catered lunch."
   }
  ],
  "forecast": [
-  {
-   "date": "2026-12-07",
-   "dow": "Mon",
-   "label": "Dec 7",
-   "weekend": false,
-   "sky": "⛅",
-   "condition": "Partly cloudy",
-   "vendor": "Tender Greens",
-   "short": "Tender Greens",
-   "icon": "🥗",
-   "p": 24,
-   "arrival": "10:57",
-   "delay_pct": 9
-  },
   {
    "date": "2026-12-08",
    "dow": "Tue",
@@ -131,7 +117,7 @@
    "vendor": "Porto's",
    "short": "Porto's",
    "icon": "🥐",
-   "p": 22,
+   "p": 24,
    "arrival": "11:04",
    "delay_pct": 0
   },
@@ -145,7 +131,7 @@
    "vendor": "Guzzu",
    "short": "Guzzu",
    "icon": "🍱",
-   "p": 11,
+   "p": 12,
    "arrival": "10:58",
    "delay_pct": 0
   },
@@ -201,9 +187,9 @@
    "vendor": "Tender Greens",
    "short": "Tender Greens",
    "icon": "🥗",
-   "p": 24,
+   "p": 23,
    "arrival": "10:57",
-   "delay_pct": 9
+   "delay_pct": 18
   },
   {
    "date": "2026-12-15",
@@ -215,9 +201,23 @@
    "vendor": "Mendocino Farms",
    "short": "Mendo",
    "icon": "🥪",
-   "p": 8,
+   "p": 9,
    "arrival": "11:02",
    "delay_pct": 8
+  },
+  {
+   "date": "2026-12-16",
+   "dow": "Wed",
+   "label": "Dec 16",
+   "weekend": false,
+   "sky": "⛅",
+   "condition": "Partly cloudy",
+   "vendor": "Porto's",
+   "short": "Porto's",
+   "icon": "🥐",
+   "p": 23,
+   "arrival": "11:04",
+   "delay_pct": 0
   }
  ]
 }
