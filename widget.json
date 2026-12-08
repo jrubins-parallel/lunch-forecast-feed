@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-08T09:58-08:00",
+ "generated": "2026-12-08T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 16,
- "top3_pct": 40,
+ "top3_pct": 39,
  "recent": [
+  {
+   "date": "2026-12-08",
+   "vendor": "CCC",
+   "icon": "🍗",
+   "cuisine": "Chicken & salads",
+   "announced": "10:51",
+   "late": false
+  },
   {
    "date": "2026-12-07",
    "vendor": "John's Kabob",
@@ -34,14 +42,6 @@
    "icon": "🍚",
    "cuisine": "Korean bibimbap",
    "announced": "11:04",
-   "late": false
-  },
-  {
-   "date": "2026-12-01",
-   "vendor": "Porto's",
-   "icon": "🥐",
-   "cuisine": "Cuban bakery",
-   "announced": "10:36",
    "late": false
   }
  ],
@@ -94,20 +94,6 @@
  ],
  "forecast": [
   {
-   "date": "2026-12-08",
-   "dow": "Tue",
-   "label": "Dec 8",
-   "weekend": false,
-   "sky": "☁️",
-   "condition": "Cloudy",
-   "vendor": "Mendocino Farms",
-   "short": "Mendo",
-   "icon": "🥪",
-   "p": 9,
-   "arrival": "11:02",
-   "delay_pct": 8
-  },
-  {
    "date": "2026-12-09",
    "dow": "Wed",
    "label": "Dec 9",
@@ -117,7 +103,7 @@
    "vendor": "Porto's",
    "short": "Porto's",
    "icon": "🥐",
-   "p": 24,
+   "p": 28,
    "arrival": "11:04",
    "delay_pct": 0
   },
@@ -145,7 +131,7 @@
    "vendor": "Ggiata",
    "short": "Ggiata",
    "icon": "🥪",
-   "p": 9,
+   "p": 10,
    "arrival": "10:56",
    "delay_pct": 27
   },
@@ -201,7 +187,7 @@
    "vendor": "Mendocino Farms",
    "short": "Mendo",
    "icon": "🥪",
-   "p": 9,
+   "p": 8,
    "arrival": "11:02",
    "delay_pct": 8
   },
@@ -217,6 +203,20 @@
    "icon": "🥐",
    "p": 23,
    "arrival": "11:04",
+   "delay_pct": 0
+  },
+  {
+   "date": "2026-12-17",
+   "dow": "Thu",
+   "label": "Dec 17",
+   "weekend": false,
+   "sky": "☁️",
+   "condition": "Cloudy",
+   "vendor": "Guzzu",
+   "short": "Guzzu",
+   "icon": "🍱",
+   "p": 11,
+   "arrival": "10:58",
    "delay_pct": 0
   }
  ]
