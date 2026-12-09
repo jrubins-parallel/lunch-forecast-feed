@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:59-08:00",
+ "generated": "2026-12-09T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 16,
  "top3_pct": 39,
@@ -47,6 +47,15 @@
  ],
  "advisories": [
   {
+   "id": "confirmed-2026-12-09",
+   "date": "2026-12-09",
+   "label": "Wed Dec 9",
+   "icon": "📣",
+   "kind": "Announced",
+   "title": "Porto's",
+   "detail": "Porto's ETA ~11:30 today"
+  },
+  {
    "id": "closed-2026-12-21",
    "date": "2026-12-21",
    "label": "Mon Dec 21",
@@ -77,15 +86,6 @@
    "id": "closed-2026-12-24",
    "date": "2026-12-24",
    "label": "Thu Dec 24",
-   "icon": "🏖️",
-   "kind": "No catering",
-   "title": "Year-end break (expected, like last year)",
-   "detail": "Office holiday: no catered lunch."
-  },
-  {
-   "id": "closed-2026-12-25",
-   "date": "2026-12-25",
-   "label": "Fri Dec 25",
    "icon": "🏖️",
    "kind": "No catering",
    "title": "Year-end break (expected, like last year)",
