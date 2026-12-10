@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-10T09:59-08:00",
+ "generated": "2026-12-10T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 17,
  "top3_pct": 40,
  "recent": [
+  {
+   "date": "2026-12-10",
+   "vendor": "Urbane Cafe",
+   "icon": "🥪",
+   "cuisine": "Sandwiches",
+   "announced": "10:48",
+   "late": false
+  },
   {
    "date": "2026-12-09",
    "vendor": "Porto's",
@@ -34,14 +42,6 @@
    "icon": "🥪",
    "cuisine": "Sandwiches",
    "announced": "10:50",
-   "late": false
-  },
-  {
-   "date": "2026-12-03",
-   "vendor": "Sticky Rice",
-   "icon": "🍚",
-   "cuisine": "Thai",
-   "announced": "11:09",
    "late": false
   }
  ],
@@ -93,20 +93,6 @@
   }
  ],
  "forecast": [
-  {
-   "date": "2026-12-10",
-   "dow": "Thu",
-   "label": "Dec 10",
-   "weekend": false,
-   "sky": "☁️",
-   "condition": "Cloudy",
-   "vendor": "Guzzu",
-   "short": "Guzzu",
-   "icon": "🍱",
-   "p": 15,
-   "arrival": "10:58",
-   "delay_pct": 0
-  },
   {
    "date": "2026-12-11",
    "dow": "Fri",
@@ -187,7 +173,7 @@
    "vendor": "Porto's",
    "short": "Porto's",
    "icon": "🥐",
-   "p": 25,
+   "p": 24,
    "arrival": "11:04",
    "delay_pct": 9
   },
@@ -218,6 +204,20 @@
    "p": 9,
    "arrival": "10:56",
    "delay_pct": 27
+  },
+  {
+   "date": "2026-12-19",
+   "dow": "Sat",
+   "label": "Dec 19",
+   "weekend": true,
+   "sky": "🌙",
+   "condition": "No catering",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
   }
  ]
 }
