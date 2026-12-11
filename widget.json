@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-11T09:59-08:00",
+ "generated": "2026-12-11T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
- "top1_pct": 17,
- "top3_pct": 40,
+ "top1_pct": 16,
+ "top3_pct": 39,
  "recent": [
+  {
+   "date": "2026-12-11",
+   "vendor": "All'Antico Vinaio",
+   "icon": "🥪",
+   "cuisine": "Italian sandwiches",
+   "announced": "10:52",
+   "late": false
+  },
   {
    "date": "2026-12-10",
    "vendor": "Urbane Cafe",
@@ -35,14 +43,6 @@
    "cuisine": "Mediterranean kabobs",
    "announced": "11:24",
    "late": true
-  },
-  {
-   "date": "2026-12-04",
-   "vendor": "Urbane Cafe",
-   "icon": "🥪",
-   "cuisine": "Sandwiches",
-   "announced": "10:50",
-   "late": false
   }
  ],
  "advisories": [
@@ -93,20 +93,6 @@
   }
  ],
  "forecast": [
-  {
-   "date": "2026-12-11",
-   "dow": "Fri",
-   "label": "Dec 11",
-   "weekend": false,
-   "sky": "☁️",
-   "condition": "Cloudy",
-   "vendor": "Ggiata",
-   "short": "Ggiata",
-   "icon": "🥪",
-   "p": 11,
-   "arrival": "10:56",
-   "delay_pct": 27
-  },
   {
    "date": "2026-12-12",
    "dow": "Sat",
@@ -202,13 +188,27 @@
    "short": "Ggiata",
    "icon": "🥪",
    "p": 9,
-   "arrival": "10:56",
-   "delay_pct": 27
+   "arrival": "10:54",
+   "delay_pct": 25
   },
   {
    "date": "2026-12-19",
    "dow": "Sat",
    "label": "Dec 19",
+   "weekend": true,
+   "sky": "🌙",
+   "condition": "No catering",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-20",
+   "dow": "Sun",
+   "label": "Dec 20",
    "weekend": true,
    "sky": "🌙",
    "condition": "No catering",
