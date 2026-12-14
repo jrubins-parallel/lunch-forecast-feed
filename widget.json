@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-14T09:59-08:00",
+ "generated": "2026-12-14T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 15,
  "top3_pct": 38,
  "recent": [
+  {
+   "date": "2026-12-14",
+   "vendor": "Mendocino Farms",
+   "icon": "🥪",
+   "cuisine": "Sandwiches & salads",
+   "announced": "10:30",
+   "late": false
+  },
   {
    "date": "2026-12-11",
    "vendor": "All'Antico Vinaio",
@@ -35,14 +43,6 @@
    "cuisine": "Chicken & salads",
    "announced": "10:51",
    "late": false
-  },
-  {
-   "date": "2026-12-07",
-   "vendor": "John's Kabob",
-   "icon": "🍢",
-   "cuisine": "Mediterranean kabobs",
-   "announced": "11:24",
-   "late": true
   }
  ],
  "advisories": [
@@ -94,30 +94,16 @@
  ],
  "forecast": [
   {
-   "date": "2026-12-14",
-   "dow": "Mon",
-   "label": "Dec 14",
-   "weekend": false,
-   "sky": "⛅",
-   "condition": "Partly cloudy",
-   "vendor": "Tender Greens",
-   "short": "Tender Greens",
-   "icon": "🥗",
-   "p": 23,
-   "arrival": "10:57",
-   "delay_pct": 18
-  },
-  {
    "date": "2026-12-15",
    "dow": "Tue",
    "label": "Dec 15",
    "weekend": false,
    "sky": "☁️",
    "condition": "Cloudy",
-   "vendor": "Mendocino Farms",
-   "short": "Mendo",
-   "icon": "🥪",
-   "p": 8,
+   "vendor": "Tender Greens",
+   "short": "Tender Greens",
+   "icon": "🥗",
+   "p": 10,
    "arrival": "11:02",
    "delay_pct": 8
   },
@@ -131,7 +117,7 @@
    "vendor": "Porto's",
    "short": "Porto's",
    "icon": "🥐",
-   "p": 24,
+   "p": 27,
    "arrival": "11:04",
    "delay_pct": 9
   },
@@ -209,6 +195,20 @@
    "date": "2026-12-22",
    "dow": "Tue",
    "label": "Dec 22",
+   "weekend": true,
+   "sky": "🏖️",
+   "condition": "Year-end break (expected, like last year)",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-23",
+   "dow": "Wed",
+   "label": "Dec 23",
    "weekend": true,
    "sky": "🏖️",
    "condition": "Year-end break (expected, like last year)",
