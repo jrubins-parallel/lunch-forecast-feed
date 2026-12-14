@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11T11:11-08:00",
+ "generated": "2026-12-14T09:59-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
- "top1_pct": 16,
- "top3_pct": 39,
+ "top1_pct": 15,
+ "top3_pct": 38,
  "recent": [
   {
    "date": "2026-12-11",
@@ -94,34 +94,6 @@
  ],
  "forecast": [
   {
-   "date": "2026-12-12",
-   "dow": "Sat",
-   "label": "Dec 12",
-   "weekend": true,
-   "sky": "🌙",
-   "condition": "No catering",
-   "vendor": "",
-   "short": "",
-   "icon": "",
-   "p": null,
-   "arrival": "",
-   "delay_pct": null
-  },
-  {
-   "date": "2026-12-13",
-   "dow": "Sun",
-   "label": "Dec 13",
-   "weekend": true,
-   "sky": "🌙",
-   "condition": "No catering",
-   "vendor": "",
-   "short": "",
-   "icon": "",
-   "p": null,
-   "arrival": "",
-   "delay_pct": null
-  },
-  {
    "date": "2026-12-14",
    "dow": "Mon",
    "label": "Dec 14",
@@ -188,8 +160,8 @@
    "short": "Ggiata",
    "icon": "🥪",
    "p": 9,
-   "arrival": "10:54",
-   "delay_pct": 25
+   "arrival": "10:56",
+   "delay_pct": 27
   },
   {
    "date": "2026-12-19",
@@ -212,6 +184,34 @@
    "weekend": true,
    "sky": "🌙",
    "condition": "No catering",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-21",
+   "dow": "Mon",
+   "label": "Dec 21",
+   "weekend": true,
+   "sky": "🏖️",
+   "condition": "Year-end break (expected, like last year)",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-22",
+   "dow": "Tue",
+   "label": "Dec 22",
+   "weekend": true,
+   "sky": "🏖️",
+   "condition": "Year-end break (expected, like last year)",
    "vendor": "",
    "short": "",
    "icon": "",
