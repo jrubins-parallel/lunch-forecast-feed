@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-16T09:59-08:00",
+ "generated": "2026-12-16T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 14,
  "top3_pct": 38,
  "recent": [
+  {
+   "date": "2026-12-16",
+   "vendor": "Urbane Cafe",
+   "icon": "🥪",
+   "cuisine": "Sandwiches",
+   "announced": "11:07",
+   "late": false
+  },
   {
    "date": "2026-12-15",
    "vendor": "Gogobop",
@@ -35,14 +43,6 @@
    "cuisine": "Sandwiches",
    "announced": "10:48",
    "late": false
-  },
-  {
-   "date": "2026-12-09",
-   "vendor": "Porto's",
-   "icon": "🥐",
-   "cuisine": "Cuban bakery",
-   "announced": "12:20",
-   "late": true
   }
  ],
  "advisories": [
@@ -94,30 +94,16 @@
  ],
  "forecast": [
   {
-   "date": "2026-12-16",
-   "dow": "Wed",
-   "label": "Dec 16",
+   "date": "2026-12-17",
+   "dow": "Thu",
+   "label": "Dec 17",
    "weekend": false,
    "sky": "⛅",
    "condition": "Partly cloudy",
    "vendor": "Porto's",
    "short": "Porto's",
    "icon": "🥐",
-   "p": 32,
-   "arrival": "11:04",
-   "delay_pct": 9
-  },
-  {
-   "date": "2026-12-17",
-   "dow": "Thu",
-   "label": "Dec 17",
-   "weekend": false,
-   "sky": "☁️",
-   "condition": "Cloudy",
-   "vendor": "Guzzu",
-   "short": "Guzzu",
-   "icon": "🍱",
-   "p": 12,
+   "p": 21,
    "arrival": "10:58",
    "delay_pct": 0
   },
@@ -209,6 +195,20 @@
    "date": "2026-12-24",
    "dow": "Thu",
    "label": "Dec 24",
+   "weekend": true,
+   "sky": "🏖️",
+   "condition": "Year-end break (expected, like last year)",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-25",
+   "dow": "Fri",
+   "label": "Dec 25",
    "weekend": true,
    "sky": "🏖️",
    "condition": "Year-end break (expected, like last year)",
