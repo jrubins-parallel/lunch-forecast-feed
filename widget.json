@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-17T09:59-08:00",
+ "generated": "2026-12-17T11:11-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 14,
  "top3_pct": 38,
  "recent": [
+  {
+   "date": "2026-12-17",
+   "vendor": "Porto's",
+   "icon": "🥐",
+   "cuisine": "Cuban bakery",
+   "announced": "10:49",
+   "late": false
+  },
   {
    "date": "2026-12-16",
    "vendor": "Urbane Cafe",
@@ -34,14 +42,6 @@
    "icon": "🥪",
    "cuisine": "Italian sandwiches",
    "announced": "10:52",
-   "late": false
-  },
-  {
-   "date": "2026-12-10",
-   "vendor": "Urbane Cafe",
-   "icon": "🥪",
-   "cuisine": "Sandwiches",
-   "announced": "10:48",
    "late": false
   }
  ],
@@ -94,20 +94,6 @@
  ],
  "forecast": [
   {
-   "date": "2026-12-17",
-   "dow": "Thu",
-   "label": "Dec 17",
-   "weekend": false,
-   "sky": "⛅",
-   "condition": "Partly cloudy",
-   "vendor": "Porto's",
-   "short": "Porto's",
-   "icon": "🥐",
-   "p": 21,
-   "arrival": "10:58",
-   "delay_pct": 0
-  },
-  {
    "date": "2026-12-18",
    "dow": "Fri",
    "label": "Dec 18",
@@ -117,7 +103,7 @@
    "vendor": "Ggiata",
    "short": "Ggiata",
    "icon": "🥪",
-   "p": 9,
+   "p": 11,
    "arrival": "10:56",
    "delay_pct": 27
   },
@@ -212,6 +198,20 @@
    "weekend": true,
    "sky": "🏖️",
    "condition": "Year-end break (expected, like last year)",
+   "vendor": "",
+   "short": "",
+   "icon": "",
+   "p": null,
+   "arrival": "",
+   "delay_pct": null
+  },
+  {
+   "date": "2026-12-26",
+   "dow": "Sat",
+   "label": "Dec 26",
+   "weekend": true,
+   "sky": "🌙",
+   "condition": "No catering",
    "vendor": "",
    "short": "",
    "icon": "",
