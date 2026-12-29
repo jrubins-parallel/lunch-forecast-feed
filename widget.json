@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-29T09:59-08:00",
+ "generated": "2026-12-29T11:32-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 15,
- "top3_pct": 40,
+ "top3_pct": 39,
  "recent": [
+  {
+   "date": "2026-12-29",
+   "vendor": "Guzzu",
+   "icon": "🍱",
+   "cuisine": "Japanese bento",
+   "announced": "11:27",
+   "late": false
+  },
   {
    "date": "2026-12-28",
    "vendor": "Tender Greens",
@@ -34,14 +42,6 @@
    "icon": "🥟",
    "cuisine": "Taiwanese",
    "announced": "11:00",
-   "late": false
-  },
-  {
-   "date": "2026-12-21",
-   "vendor": "Tender Greens",
-   "icon": "🥗",
-   "cuisine": "Salads & plates",
-   "announced": "11:15",
    "late": false
   }
  ],
@@ -84,20 +84,6 @@
   }
  ],
  "forecast": [
-  {
-   "date": "2026-12-29",
-   "dow": "Tue",
-   "label": "Dec 29",
-   "weekend": true,
-   "sky": "🏖️",
-   "condition": "Year-end break (expected, like last year)",
-   "vendor": "",
-   "short": "",
-   "icon": "",
-   "p": null,
-   "arrival": "",
-   "delay_pct": null
-  },
   {
    "date": "2026-12-30",
    "dow": "Wed",
@@ -189,11 +175,11 @@
    "weekend": false,
    "sky": "☁️",
    "condition": "Cloudy",
-   "vendor": "Guzzu",
-   "short": "Guzzu",
-   "icon": "🍱",
-   "p": 6,
-   "arrival": "11:02",
+   "vendor": "John's Kabob",
+   "short": "John's Kabob",
+   "icon": "🍢",
+   "p": 5,
+   "arrival": "11:03",
    "delay_pct": 8
   },
   {
@@ -209,6 +195,20 @@
    "p": 24,
    "arrival": "11:04",
    "delay_pct": 9
+  },
+  {
+   "date": "2027-01-07",
+   "dow": "Thu",
+   "label": "Jan 7",
+   "weekend": false,
+   "sky": "☁️",
+   "condition": "Cloudy",
+   "vendor": "Tender Greens",
+   "short": "Tender Greens",
+   "icon": "🥗",
+   "p": 6,
+   "arrival": "10:58",
+   "delay_pct": 0
   }
  ]
 }
