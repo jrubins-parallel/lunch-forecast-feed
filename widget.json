@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T11:32-08:00",
+ "generated": "2026-12-30T09:59-08:00",
  "dashboard_url": "https://claude.ai/artifact/9L2GLDqhSNaStfPFdiLbnz",
  "top1_pct": 15,
  "top3_pct": 39,
@@ -47,13 +47,13 @@
  ],
  "advisories": [
   {
-   "id": "closed-2026-12-30",
+   "id": "confirmed-2026-12-30",
    "date": "2026-12-30",
    "label": "Wed Dec 30",
-   "icon": "🏖️",
-   "kind": "No catering",
-   "title": "Year-end break (expected, like last year)",
-   "detail": "Office holiday: no catered lunch."
+   "icon": "📣",
+   "kind": "Announced",
+   "title": "Levain",
+   "detail": "Levain lunch coming around 10:45 today"
   },
   {
    "id": "closed-2026-12-31",
@@ -179,7 +179,7 @@
    "short": "John's Kabob",
    "icon": "🍢",
    "p": 5,
-   "arrival": "11:03",
+   "arrival": "11:02",
    "delay_pct": 8
   },
   {
